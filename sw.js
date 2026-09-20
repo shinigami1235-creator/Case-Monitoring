@@ -1,5 +1,5 @@
 // Offline cache for the app files. Change VERSION whenever any file changes.
-const VERSION = 'case-monitor-v2';
+const VERSION = 'case-monitor-v3';
 const FILES = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
   'app.bundle.js',

@@ -198,3 +198,5 @@ input.invalid, select.invalid { border-color: var(--bad); }
 .setup-body h1 { margin-bottom: 8px; }
 .grid2 > *, .grid3 > * { min-width: 0; }
 input[type=date] { min-width: 0; -webkit-appearance: none; appearance: none; }
+.install-card { margin-bottom: 12px; }
+.setup-body .install-card { border-color: var(--p100); background: var(--p50); }
